@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: spring-event-service
+
+logging:
+  level:
+    root: info
